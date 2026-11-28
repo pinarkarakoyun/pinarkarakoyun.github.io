@@ -228,25 +228,4 @@ export const projects = [
     tech: ['Java', 'Swing', 'OOP'],
     links: { github: 'https://github.com/pinarkarakoyun/java-oop-projects' },
   },
-  {
-    id: 'high-low-card-game',
-    title: 'High-Low Card Game',
-    status: 'in-progress',
-    tags: ['school'],
-    context: { tr: 'Okul projesi', en: 'School project' },
-    problem: {
-      tr: 'Nesne yönelimli programlamayı gerçekten anlamak için kuralları ve durumu olan küçük ama eksiksiz bir uygulama yazmak istedim.',
-      en: 'I wanted to truly understand object-oriented programming by building a small but complete application with rules and state.',
-    },
-    solution: {
-      tr: 'Kart, deste ve el sınıflarıyla modellenmiş, Swing arayüzlü bir "büyük mü küçük mü" kart oyunu.',
-      en: 'A "higher or lower" card game with a Swing interface, modeled with Card, Deck and Hand classes.',
-    },
-    next: {
-      tr: 'Oyunu tamamlayıp kendi reposunda GitHub’a yüklemek.',
-      en: 'Finish the game and publish it in its own GitHub repository.',
-    },
-    tech: ['Java', 'Swing', 'OOP'],
-    links: { github: null },
-  },
 ]
