@@ -14,13 +14,13 @@ export const profile = {
   about: {
     tr: [
       'Antalya Bilim Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Projelerimin çoğu çevremde gördüğüm bir sorundan doğuyor.',
-      'Stajlarımda kurumsal uygulamalar, chatbot geliştirme, iş süreçleri analizi ve süreç otomasyonu (RPA, SAP) üzerine çalıştım. Şu anda Elektraweb’de kalite yönetimi sistemi üzerinde staj yapıyorum. Teknik bilgimi gerçek iş süreçleriyle birleştirmeyi seviyorum.',
-      'Henüz tek bir alana kapanmadım; web, mobil ve yapay zekânın günlük hayatta kullanımı ilgimi çekiyor. Her projede biraz daha büyüyerek istikrarlı şekilde üretmeye devam ediyorum.',
+      'Stajlarımda kurumsal uygulamalar, chatbot geliştirme, iş süreçleri analizi ve süreç otomasyonu (RPA, SAP) ve kalite yönetimi yazılımları üzerine çalıştım. Teknik bilgimi gerçek iş süreçleriyle birleştirmeyi seviyorum.',
+      'Odak alanım web ve mobil geliştirme; yapay zekânın pratik kullanımlarına da giderek daha çok ilgi duyuyorum. Gerçek iş ihtiyaçlarını güvenilir ve kullanıcı dostu ürünlere dönüştürmeyi hedefliyor, her projede kendimi bir adım daha geliştiriyorum.',
     ],
     en: [
       "I'm a senior Computer Engineering student at Antalya Bilim University. Most of my projects start with a problem I notice around me.",
-      "During my internships I worked on enterprise applications, chatbot development, business process analysis and process automation (RPA, SAP). I'm currently interning at Elektraweb, working on their quality management system. I enjoy connecting technical skills with real business processes.",
-      "I haven't locked myself into a single field yet; web, mobile and using AI in everyday life all interest me. I keep building steadily and grow a little with every project.",
+      "During my internships I worked on enterprise applications, chatbot development, business process analysis and process automation (RPA, SAP) and quality management software. I enjoy connecting technical skills with real business processes.",
+      'My focus is full-stack web and mobile development, with a growing interest in practical AI applications. I aim to turn real business needs into reliable, user-friendly products, and I keep improving with every project I ship.',
     ],
   },
   location: { tr: 'Antalya, Türkiye', en: 'Antalya, Türkiye' },
@@ -29,7 +29,8 @@ export const profile = {
     { icon: 'pin', label: { tr: 'Konum', en: 'Location' }, value: { tr: 'Antalya, Türkiye', en: 'Antalya, Türkiye' } },
     { icon: 'cap', label: { tr: 'Okul', en: 'School' }, value: { tr: 'Antalya Bilim Üniversitesi', en: 'Antalya Bilim University' } },
     { icon: 'star', label: { tr: 'Seviye', en: 'Level' }, value: { tr: '4. sınıf', en: 'Senior (4th year)' } },
-    { icon: 'sword', label: { tr: 'Şu an', en: 'Current quest' }, value: { tr: 'Elektraweb stajyeri', en: 'Intern at Elektraweb' } },  ],
+    { icon: 'sword', label: { tr: 'Şu an', en: 'Current quest' }, value: { tr: 'Yeni fırsatlara açık', en: 'Open to opportunities' } },
+  ],
   links: {
     email: 'pinarkarakoyun7@hotmail.com',
     github: 'https://github.com/pinarkarakoyun',

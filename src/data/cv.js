@@ -3,21 +3,19 @@
 
 export const cv = {
   summary: {
-    tr: 'Antalya Bilim Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Çevremde gördüğüm gerçek problemlere yazılımla çözüm üretiyorum: bir terzi dükkânı için QR kodlu sipariş takibi, bir pilates stüdyosu için rezervasyon sistemi. Stajlarımda kurumsal uygulamalar, süreç otomasyonu (RPA, SAP) ve yapay zekâ destekli kalite yönetimi üzerine çalıştım.',
-    en: 'Senior Computer Engineering student at Antalya Bilim University. I build software for real-life problems I see around me: QR-based order tracking for a tailoring shop and a booking system for a Pilates studio. During my internships I worked on enterprise applications, process automation (RPA, SAP) and AI-supported quality management.',
+    tr: 'Antalya Bilim Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Çevremde gördüğüm gerçek problemlere yazılımla çözüm üretiyorum: bir terzi dükkânı için QR kodlu sipariş takibi, bir pilates stüdyosu için rezervasyon sistemi. Stajlarımda kurumsal uygulamalar, süreç otomasyonu (RPA, SAP) ve kalite yönetimi yazılımları üzerine çalıştım.',
+    en: 'Senior Computer Engineering student at Antalya Bilim University. I build software for real-life problems I see around me: QR-based order tracking for a tailoring shop and a booking system for a Pilates studio. During my internships I worked on enterprise applications, process automation (RPA, SAP) and quality management software.',
   },
 
   // Staj maddeleri, experience.js'teki şirket adıyla eşleşir
   experience: {
     'Talya Bilişim · Elektraweb': {
       tr: [
-        'TÜBİTAK 1501 destekli Talya QMS-AI projesinin (otellerde yapay zekâ ile kalite riski tahmini) ekibinde yer alıyorum.',
-        'Elektra QM’in yeni doküman yönetim sistemine (DYS) yazılım tarafında eklemeler ve düzenlemeler yapıyor, yeni ekranları test ediyorum.',
+        'Elektra QM’in yeni DYS ekranını ve v2.elektraweb.com’un yeni ekranlarını test edip düzenlemeler ve iyileştirmeler yaptım.',
         'Elektra QM için kullanıcı kılavuzu ve Elektraweb için rakip ve pazar analizi raporu hazırladım.',
       ],
       en: [
-        'Team member on Talya QMS-AI, a TÜBİTAK 1501-funded project that uses AI to predict quality risks in hotels.',
-        'Developing software additions and changes for Elektra QM’s new document management system and testing its new screens.',
+        'Tested Elektra QM’s new document management screen and the new v2.elektraweb.com screens, and made fixes and improvements to them.',
         'Wrote a user guide for Elektra QM and a competitor and market analysis report for Elektraweb.',
       ],
     },
