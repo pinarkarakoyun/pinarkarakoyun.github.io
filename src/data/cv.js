@@ -15,7 +15,7 @@ export const cv = {
         'Elektra QM için kullanıcı kılavuzu ve Elektraweb için rakip ve pazar analizi raporu hazırladım.',
       ],
       en: [
-        'Tested Elektra QM’s new document management screen and the new v2.elektraweb.com screens, and made fixes and improvements to them.',
+        'Tested, fixed and improved Elektra QM’s new document management screen and the new v2.elektraweb.com screens.',
         'Wrote a user guide for Elektra QM and a competitor and market analysis report for Elektraweb.',
       ],
     },
@@ -71,6 +71,20 @@ export const cv = {
       line: {
         tr: 'JWT kimlik doğrulamalı gelir-gider takibi; REST API, kategori ve aylık özet, harcama grafiği.',
         en: 'Income and expense tracker with JWT authentication; REST API, categories, monthly summary and spending chart.',
+      },
+    },
+    {
+      id: 'trashnet-waste-classification',
+      line: {
+        tr: 'Derin öğrenme grup projesi: hafif bir CNN ile üç önceden eğitilmiş modelin karşılaştırması (en iyi 0,90 macro-F1). Veri hattını ve ortak deney altyapısını kurdum.',
+        en: 'Deep learning group project comparing a lightweight CNN with three pretrained models (best macro-F1: 0.90). I built the data pipeline and shared experiment setup.',
+      },
+    },
+    {
+      id: 'cartoon-me',
+      line: {
+        tr: 'Görüntü işleme dersi, 5 kişilik grup projesi: klasik yöntemlerle 10 efektli fotoğraf stüdyosu. Gece sahnesi ve tablo renk aktarımı gibi efektleri ve tahmin oyununu geliştirdim.',
+        en: 'Image processing course project in a team of five: a photo studio with 10 effects built on classical methods. I developed effects such as night scenes and colour transfer, plus a game.',
       },
     },
     {
