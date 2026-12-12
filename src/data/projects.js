@@ -157,6 +157,54 @@ export const projects = [
     links: { github: 'https://github.com/pinarkarakoyun/personal-finance-tracker' },
   },
   {
+    id: 'trashnet-waste-classification',
+    title: { tr: 'TrashNet Atık Sınıflandırma', en: 'TrashNet Waste Classification' },
+    status: 'done',
+    tags: ['school'],
+    context: { tr: 'Grup projesi · Derin Öğrenme', en: 'Group project · Deep Learning' },
+    problem: {
+      tr: 'Geri dönüşümde atığı fotoğrafından doğru sınıfa ayırmak zor: cam ile plastik birbirine benziyor, “çöp” sınıfında ise sadece 137 örnek var. Küçük bir model bu işte büyük modellere ne kadar yaklaşabilir?',
+      en: 'Sorting recyclables from a photo is hard: glass and plastic look alike, and the “trash” class has only 137 examples. How close can a small model get to the larger ones?',
+    },
+    solution: {
+      tr: 'Sıfırdan eğitilen hafif bir CNN’i, önceden eğitilmiş üç modelle (MobileNetV2, EfficientNetB0, ResNet50) aynı veri bölünmesi üzerinde karşılaştırdık; en iyi test sonucunu EfficientNetB0 verdi (0,90 macro-F1, %91,6 doğruluk). Ben herkesin kullandığı veri hattını ve ortak deney altyapısını kurdum; veri setinde farklı sınıflarla etiketlenmiş 3 kopya görüntü bulup çıkardım.',
+      en: 'We compared a lightweight CNN trained from scratch with three pretrained models (MobileNetV2, EfficientNetB0, ResNet50) on the same data split; EfficientNetB0 gave the best test result (0.90 macro-F1, 91.6% accuracy). I built the data pipeline and experiment setup the whole team used, and found and removed 3 duplicate images that were labelled as different classes.',
+    },
+    image: {
+      src: 'projects/trashnet.jpg',
+      alt: {
+        tr: 'TrashNet veri setinden altı örnek fotoğraf: karton, cam, metal, kâğıt, plastik ve çöp',
+        en: 'Six sample photos from the TrashNet dataset: cardboard, glass, metal, paper, plastic and trash',
+      },
+    },
+    tech: ['Python', 'TensorFlow', 'Keras', 'scikit-learn', 'Google Colab'],
+    links: { github: 'https://github.com/pinarkarakoyun/trashnet-waste-classification' },
+  },
+  {
+    id: 'cartoon-me',
+    title: 'Cartoon Me!',
+    status: 'done',
+    tags: ['school'],
+    context: { tr: '5 kişilik grup projesi · Sayısal Görüntü İşleme', en: 'Group project, team of 5 · Digital Image Processing' },
+    problem: {
+      tr: 'Fotoğrafı çizgi filme çeviren uygulamaların çoğu yapay zekâ kullanıyor ve arkada ne olduğu görünmüyor. Aynı etkiyi sadece klasik görüntü işleme yöntemleriyle, her adımı açıklanabilir şekilde elde etmek istedik.',
+      en: 'Most apps that turn photos into cartoons use AI and hide what happens inside. We wanted the same effect using only classical image processing, with every step explainable.',
+    },
+    solution: {
+      tr: '10 efektli bir fotoğraf stüdyosu: kullanıcı fotoğrafını yüklüyor, efekti seçip ayarlıyor, histogram ve kenar analizini görüyor. Ben gündüz fotoğrafını geceye çeviren Cartoon Night, ünlü tabloların renklerini aktaran Painting Palette ve Time Machine gibi efektleri ve “Tabloyu Bul” oyununu geliştirdim.',
+      en: 'A photo studio with 10 effects: users upload a photo, pick and tune an effect, and see histogram and edge analysis. I developed effects such as Cartoon Night, which turns day into night, Painting Palette, which borrows the colours of famous paintings, and Time Machine, plus the “Find the Painting” game.',
+    },
+    image: {
+      src: 'projects/cartoon-me.jpg',
+      alt: {
+        tr: 'Aynı Eyfel Kulesi fotoğrafının orijinali ve beş efekt uygulanmış hâli: gece, çizgi roman, karakalem, piksel ve neon',
+        en: 'The same Eiffel Tower photo in its original form and with five effects: night, comic book, pencil sketch, pixel art and neon',
+      },
+    },
+    tech: ['Python', 'OpenCV', 'NumPy', 'Streamlit', 'pytest'],
+    links: { github: 'https://github.com/bilge-tech/CartoonMe-' },
+  },
+  {
     id: 'ebassist',
     title: 'eBAssist Chatbot',
     status: 'done',
