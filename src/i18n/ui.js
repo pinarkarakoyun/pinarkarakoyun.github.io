@@ -51,7 +51,6 @@ export const ui = {
     all: { tr: 'Tümü', en: 'All' },
     business: { tr: 'Gerçek işletmeler', en: 'Real businesses' },
     web: { tr: 'Web', en: 'Web' },
-    embedded: { tr: 'Gömülü', en: 'Embedded' },
     school: { tr: 'Okul', en: 'School' },
     internship: { tr: 'Staj', en: 'Internship' },
     showing: { tr: 'proje gösteriliyor', en: 'projects shown' },

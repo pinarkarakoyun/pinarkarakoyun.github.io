@@ -1,6 +1,6 @@
 // Projeler: her biri "Problem → Çözüm" kartı olarak gösterilir.
 // title: düz metin ya da iki dilli { tr, en }.
-// tags: filtre kategorileri: 'business' | 'web' | 'embedded' | 'school' | 'internship'
+// tags: filtre kategorileri: 'business' | 'web' | 'school' | 'internship'
 // status: 'done' | 'prototype' | 'in-progress' | 'planning'
 //   Rozet metni ve rengi bu anahtardan üretilir (Adım 8).
 // context: projenin türü (staj, ekip, okul...). Gerekmiyorsa yazılmaz.
@@ -246,7 +246,7 @@ export const projects = [
     id: '8051-led-matrix',
     title: '8051 Scrolling LED Matrix',
     status: 'done',
-    tags: ['embedded', 'school'],
+    tags: ['school'],
     context: { tr: 'Ders projesi · Mikroişlemciler', en: 'Course project · Microprocessors' },
     problem: {
       tr: 'Sadece 3 mikrodenetleyici pini kullanarak 32 sütunluk bir LED ekranda kayan yazı göstermek ve bunu butonlarla kontrol etmek.',

@@ -6,7 +6,7 @@ import { ProjectCard } from './ProjectCard.jsx'
 import './Projects.css'
 
 // Filtre sekmeleri, sırasıyla. 'all' dışındakiler projects.js'teki tags değerleriyle eşleşir.
-const FILTERS = ['all', 'business', 'web', 'embedded', 'school', 'internship']
+const FILTERS = ['all', 'business', 'web', 'school', 'internship']
 
 const matches = (project, filter) => filter === 'all' || project.tags.includes(filter)
 
