@@ -69,8 +69,8 @@ export const cv = {
     {
       id: 'personal-finance-tracker',
       line: {
-        tr: 'JWT kimlik doğrulamalı gelir-gider takibi; REST API, kategori ve aylık özet, harcama grafiği.',
-        en: 'Income and expense tracker with JWT authentication; REST API, categories, monthly summary and spending chart.',
+        tr: 'JWT girişli gelir-gider takibi, aylık özet.',
+        en: 'Budget tracker with JWT login and charts.',
       },
     },
     {
@@ -90,8 +90,15 @@ export const cv = {
     {
       id: 'recampus',
       line: {
-        tr: 'Bitirme projesi, 4 kişilik ekipte proje yöneticisi: üniversite e-postasıyla doğrulanan öğrenciler için ikinci el, takas ve ücretsiz verme pazar yeri. Rapor ve yol haritasını hazırladım.',
-        en: 'Capstone project, project manager in a team of four: a second-hand, swap and give-away marketplace for students verified by university email. I prepared the report and roadmap.',
+        tr: 'Bitirme projesi, 4 kişilik ekibin lideri: üniversite e-postasıyla doğrulanan öğrenciler için ikinci el, takas ve ücretsiz verme pazar yeri. Analiz ve tasarım bitti, geliştirme 2. dönemde.',
+        en: 'Capstone project, leading a team of four: a second-hand, swap and give-away marketplace for students verified by university email. Analysis and design are done; development starts next term.',
+      },
+    },
+    {
+      id: 'capstone-report-auditor',
+      line: {
+        tr: 'Bitirme ve tez raporlarını inceleyen açık kaynak skill.',
+        en: 'Open-source skill that reviews capstone reports.',
       },
     },
   ],
