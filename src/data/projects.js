@@ -224,23 +224,52 @@ export const projects = [
   {
     id: 'recampus',
     title: 'RECAMPUS',
-    status: 'planning',
+    status: 'in-progress',
     tags: ['school'],
-    context: { tr: 'Bitirme projesi · 4 kişilik ekip · Proje yönetimi', en: 'Capstone project · Team of 4 · Project management' },
+    context: { tr: 'Bitirme projesi · 4 kişilik ekip · Ekip lideri', en: 'Capstone project · Team of 4 · Team lead' },
     problem: {
       tr: 'Öğrenciler dönem sonunda ders kitabı, lamba gibi eşyaları kullanmadan bırakıyor; ihtiyacı olan başka öğrenciler aynısını sıfırdan alıyor. Genel ikinci el sitelerinde öğrenciye özel güven, ders bazlı arama ve takas desteği yok.',
       en: 'At the end of each term, students leave behind textbooks, lamps and other items, while other students buy the same things new. General second-hand sites offer no student-only trust, no course-based search and no swapping.',
     },
     solution: {
-      tr: 'Üniversite e-postasıyla doğrulanan öğrencilerin satış, takas, ücretsiz verme ve “aranıyor” ilanlarını tek bir yapıda paylaştığı bir kampüs pazar yeri. Yeniden kullanılan, takas edilen ve verilen ürün sayısı, gerçek platform verisinden hesaplanan sürdürülebilirlik sayaçlarıyla gösteriliyor.',
-      en: 'A campus marketplace where students verified by their university email post sell, swap, give-away and “wanted” listings in a single structure. Sustainability counters show how many items were reused, swapped or given away, calculated from real platform data.',
+      tr: 'Antalya’daki beş üniversitenin, e-postasıyla doğrulanan öğrencilerinin satış, takas, ücretsiz verme ve “aranıyor” ilanlarını tek bir yapıda paylaşacağı mobil bir kampüs pazar yeri. Yeniden kullanılan, takas edilen ve verilen ürün sayısı, gerçek platform verisinden hesaplanan sürdürülebilirlik sayaçlarıyla gösterilecek.',
+      en: 'A mobile campus marketplace where students of five universities in Antalya, verified by their university email, will post sell, swap, give-away and “wanted” listings in a single structure. Sustainability counters will show how many items were reused, swapped or given away, calculated from real platform data.',
     },
     progress: {
-      tr: 'Proje raporunu ve yol haritasını hazırladım: kapsam kuralları, Must / Should / Nice öncelikleri ve iki dönemlik özellik planı. Geliştirme bu planla başlayacak.',
-      en: 'I prepared the project report and roadmap: scope rules, Must / Should / Nice priorities and a two-term feature plan. Development will start from this plan.',
+      tr: 'İlk dönem bitti: analiz, tasarım ve planlama tamam. Ekipçe 27 fonksiyonel gereksinim, UML ve ER diyagramları, REST API tanımları, Figma wireframe’leri ve 85 test senaryosu içeren raporu hazırladık. Ben ekibe liderlik ettim; ilan, takas ve yönetici tarafını, zaman planını ve yol haritasını üstlendim.',
+      en: 'The first term is done: analysis, design and planning are complete. As a team we wrote a report with 27 functional requirements, UML and ER diagrams, REST API definitions, Figma wireframes and 85 test cases. I led the team and took on the listing, exchange and admin side, the schedule and the roadmap.',
     },
-    tech: [],
-    links: { github: null },
+    next: {
+      tr: 'İkinci dönemde geliştirme: Flutter mobil uygulama, NestJS ve PostgreSQL sunucu, benzer ilan önerisi için Python servisi.',
+      en: 'Development in the second term: a Flutter mobile app, a NestJS and PostgreSQL backend, and a Python service that suggests similar listings.',
+    },
+    image: {
+      src: 'projects/recampus.jpg',
+      alt: {
+        tr: 'İki telefon ekranı taslağı (wireframe): öğrencinin kendi ilanları ve gelen takas teklifleri',
+        en: "Two phone wireframes: a student's own listings and the exchange offers they received",
+      },
+    },
+    // Kod 2. dönemde başlıyor: burada şimdiye kadar gerçekten kullanılan araçlar var
+    tech: ['Figma', 'UML', 'draw.io', 'Jira'],
+    links: { github: 'https://github.com/pinarkarakoyun/ReCampus' },
+  },
+  {
+    id: 'capstone-report-auditor',
+    title: 'Capstone Report Auditor',
+    status: 'done',
+    tags: ['school'],
+    context: { tr: 'Claude Code skill’i · Açık kaynak', en: 'Claude Code skill · Open source' },
+    problem: {
+      tr: 'Uzun bir bitirme raporunda gereksinimler, diyagramlar, veritabanı tabloları ve testler zamanla birbiriyle çelişmeye başlıyor. Bunları elle karşılaştırmak zor; yapay zekâya “raporumu incele” demek de çoğu zaman genel yorumlar getiriyor.',
+      en: 'In a long capstone report, requirements, diagrams, database tables and tests slowly start to contradict each other. Comparing them by hand is hard, and asking an AI to “review my report” often brings back only general comments.',
+    },
+    solution: {
+      tr: 'Claude’a sabit bir inceleme süreci öğreten bir skill: raporu üniversitenin kılavuzuyla karşılaştırıyor, bölümler arası tutarlılığı, teknik içeriği ve kaynakçayı kontrol ediyor. Her bulgu raporda bir yere dayanıyor, önem derecesi alıyor ve ne yapılacağını söylüyor. Orijinal dosyaya hiç dokunmuyor; düzeltmeyi ancak istenirse bir kopya üzerinde yapıyor.',
+      en: 'A skill that teaches Claude a fixed review process: it compares the report with the university’s guideline and checks consistency between sections, technical content and references. Every finding points to a place in the report, has a severity level and says what to do next. The original file is never edited; corrections are made on a copy, and only on request.',
+    },
+    tech: ['Claude Code', 'Agent Skills', 'Markdown'],
+    links: { github: 'https://github.com/pinarkarakoyun/capstone-report-auditor' },
   },
   {
     id: '8051-led-matrix',
